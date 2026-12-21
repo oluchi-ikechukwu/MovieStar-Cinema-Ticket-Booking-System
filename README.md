@@ -75,6 +75,21 @@ The objective of this project was to apply Python programming concepts to develo
 
 It provided hands-on experience with GUI development, database integration, application logic, and user interaction.
 
+## Application Screenshots
+
+### Landing Page
+![MovieStar Landing Page](screenshots/landing_page.png)
+
+### Booking Interface
+![MovieStar Booking Interface](screenshots/booking_page.png)
+
+### Seat Selection
+![MovieStar Seat Selection](screenshots/seat_selection.png)
+
+### E-Ticket
+![MovieStar E-Ticket](screenshots/ticket.png)
+
+
 ## Author
 
 **Oluchi Ikechukwu**
