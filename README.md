@@ -11,21 +11,23 @@ MovieStar was developed as a practical Python project to demonstrate desktop app
 - **Seat Selection:** Choose seats using an interactive cinema seating interface.
 - **Automatic Price Calculation:** Calculate booking costs based on movie selection and ticket quantity.
 - **Database Management:** Store and retrieve booking information using SQLite.
-- **PDF E-Ticket Generation:** Generate and save cinema booking tickets as PDF documents using ReportLab.
+- **PDF E-Ticket Generation: Generate and save cinema booking tickets as PDF documents using ReportLab.
 - **My Bookings:** View previously recorded bookings.
 
 ## Technologies Used
 
-Python - Core programming language 
-Tkinter - Graphical User Interface 
-SQLite - Database management 
-Pillow - Image processing and movie posters 
-Datetime - Date and time handling 
-ReportLab - PDF ticket generation
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Tkinter | Graphical User Interface |
+| SQLite | Database management |
+| Pillow | Image processing and movie posters |
+| Datetime | Date and time handling |
+| ReportLab | PDF ticket generation |
 
 ## Project Structure
 
-```
+```text
 MovieStar-Cinema-Ticket-Booking-System/
 │
 ├── images/
@@ -80,3 +82,6 @@ It provided hands-on experience with GUI development, database integration, appl
 Aspiring Machine Learning Engineer | Chemical Engineering Background
 
 [GitHub Profile](https://github.com/oluchi-ikechukwu)
+
+
+
